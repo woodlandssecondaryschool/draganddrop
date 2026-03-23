@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPad Drag Script</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            overflow: hidden; /* Helps prevent scrolling on tablets */
+            margin: 20px;
+        }
+
+        #dragItem {
+            width: 100px;
+            height: 100px;
+            background-color: skyblue;
+            border: 2px solid #555;
+            border-radius: 8px;
+            cursor: move;
+            position: absolute; 
+            top: 200px;
+            left: 50px;
+            user-select: none; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            
+            /* Important for iPad: stops the screen from scrolling when dragging the box */
+            touch-action: none; 
+        }
+
+        #message {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>iPad Interactive Page</h1>
+    
+    <button id="myButton">Click Me</button>
+    <p id="message"></p>
+
+    <div id="dragItem">Drag Me!</div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
